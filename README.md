@@ -9,7 +9,7 @@
 <p align="center">
   <strong>Systems & Computer Engineer</strong>
   <br>
-  Software Development • Cybersecurity • Data & AI
+  Software Development • Data & AI
 </p>
 
 ---
