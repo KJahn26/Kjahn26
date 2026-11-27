@@ -20,7 +20,7 @@
 🎓 <strong>Ingeniero de Sistemas y Computación</strong>
 <br><br>
 
-💻 Entusiasta del <strong>desarrollo de software</strong>, <strong>ciberseguridad</strong> y <strong>análisis de datos</strong>. <br><br>
+💻 Entusiasta del <strong>desarrollo de software</strong> y <strong>análisis de datos</strong>. <br><br>
 
 🚀 Me interesa construir soluciones combinando <strong>software, datos y seguridad</strong>. <br><br>
 
